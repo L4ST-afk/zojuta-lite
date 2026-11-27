@@ -4,6 +4,13 @@
 
 This repository is a **criteria-layer snapshot**, not the master library. In keeping with that, this file records only this repository's own landing and changes, and makes no claim to track the master.
 
+## 0.3.3 — 2026-11-27 (Situation table extended to cold volumes; criterion text untouched)
+
+- **Problem**: the README "find the volume by situation" table had only 9 rows, covering 9 volumes / 71 entries; the other 7 volumes / 43 entries (37.7% of the collection) could not be reached by situation and were pushed to topic browsing. Yet volume `07` of this very collection holds the symptom-index criterion — report real coverage numbers, coverage ≠ recall — while the repo never reported its own 9/17.
+- **Change**: 7 rows added so all 16 criterion volumes are covered (`00-定名` is naming, not a criterion). The 7 new lines follow the "symptom + what I wrongly assumed" form required by the symptom-index criterion in `07`; they live in the README, with no new index volume.
+- **Honest accounting**: the table now states 16/16 volumes and 114/114 entries reachable, but the third column holds only 16 representative symptoms — not a per-entry symptom index. Recall is unmeasured. Absence from the table does not mean the problem has never appeared; use the §4 contents table by topic.
+- **Untouched**: 17 volumes, 114 entries, four-part criterion text, de-identification, CI gate. Chinese and English changed together.
+
 ## 0.3.2 — 2026-11-27 (Minimal CI: only the numbers it claims)
 
 - **Problem**: this repo had no CI; volume and entry counts were tallied by hand, so a missed edit could leave the README and the disk disagreeing with nobody noticing.
