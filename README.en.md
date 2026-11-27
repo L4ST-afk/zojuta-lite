@@ -13,7 +13,7 @@
 > *So it is taken as the method: trace its origin, demand its measurement, judge only what holds now;*
 > *no borrowed rhetoric, no imposed hierarchy — everything kept must still stand elsewhere.*
 
-This is the **criteria layer of the Zojuta main library** — a 2026-11-24 snapshot with supplements on 2026-11-25 and 2026-11-26, 17 volumes, 114 entries.
+This is the **criteria layer of the Zojuta main library** — a 2026-11-24 snapshot with supplements on 2026-11-25, 2026-11-26 and 2026-11-27, 17 volumes, 118 entries.
 
 Zojuta is a general-purpose mother tower of engineering method. The name comes from the East Pagoda on Jiangxin Island in Wenzhou — a tower whose eaves and galleries were stripped away, leaving only the skeleton, with a banyan at its crown standing in for the roof. The criteria layer inherits exactly that skeleton: keep only "which questions are worth asking", keep no ceremony.
 
@@ -23,7 +23,7 @@ The main library is not open source. Only the criteria themselves are here: whic
 
 ## What this is, and what it isn't
 
-**Is**: 114 criteria, each able to answer one question — *does this run of mine count as a violation?*
+**Is**: 118 criteria, each able to answer one question — *does this run of mine count as a violation?*
 
 **Isn't**: a checklist, a template, a best-practices collection.
 
@@ -109,7 +109,7 @@ One set of criteria, three very different sets of moves. ⛔ Don't borrow someon
 | **An agent**, wanting the model to hold the line itself | Rewrite **the criterion paragraph** as "must / must not" and put it in a system prompt or a gate description | the volume → criterion → rewrite | One condition that can be judged true or false |
 | **An author**, writing your own standard | Borrow the question, not the numbers; derive thresholds on your own ground | any similar volume | Your own rubric draft |
 
-⛔ What none of the three should do: read all 114 entries front to back. You won't retain them; you'll keep a few images instead.
+⛔ What none of the three should do: read all 118 entries front to back. You won't retain them; you'll keep a few images instead.
 
 ![Three kinds of reader, four different paths: self-check, review, agent rule source, author's own standard - each with its own entry point, moves and output](docs/readers-path.en.svg)
 
@@ -155,7 +155,7 @@ After those five steps you're not holding "a collection to read" — you're hold
 | Setting a threshold, running a control | [`01a`](criteria/01a-阈值与对照.md) (9) | Is this floor back-derived from actual results, or copied from a document? |
 | Counting runs, measuring coverage, calibrating an instrument | [`01b`](criteria/01b-口径与计数.md) (10) | Is the counting convention defined first? Has the instrument been re-checked? |
 | Writing assertions, editing tests | [`02a`](criteria/02a-断言记账.md) (5) | Does it still pass with one assertion deleted? Is every non-PASS entry booked? |
-| Writing a gate, adding a check | [`02b`](criteria/02b-闸门设计.md) (9) | Has this gate ever gone red? Does red mean the world actually changed? |
+| Writing a gate, adding a check | [`02b`](criteria/02b-闸门设计.md) (12) | Has this gate ever gone red? Does red mean the world actually changed? |
 | I cited a line number in another file; after their rewrite it points nowhere, and I blame my own docs | [`03a`](criteria/03a-锚点与引用.md) (7) | Is that reference a bare line number, or a convention-defined anchor? |
 | A script reported success but dropped the lines it wasn't meant to touch, and I suspect the lines it did touch | [`03b`](criteria/03b-解析与切块.md) (7) | Were the non-target lines written back byte-for-byte and asserted as such? |
 | A script returned empty and I concluded "no data", but the query had actually failed or exceeded its window | [`04a`](criteria/04a-状态真相.md) (6) | Is this "none" proven by the response, or inferred from the request parameters? |
@@ -167,11 +167,11 @@ After those five steps you're not holding "a collection to read" — you're hold
 | Moving data, archiving, changing machines | [`09`](criteria/09-迁移与归档.md) (3) | Is it a byte-for-byte move? Did the full hashes reconcile? |
 | I estimated width by counting characters as full-width ems and judged "doesn't fit" when it did | [`10`](criteria/10-排版与渲染.md) (6) | Was the Latin string width measured, or converted from ems? |
 | I fixed the error at the end of the chain; the symptom vanished but the result didn't change | [`11`](criteria/11-依赖与就绪.md) (5) | Did the failure start here, or at an earlier decision? |
-| I appended a new entry and it silently joined the previous group; the count gate went red and I thought position didn't matter | [`12`](criteria/12-文档治理.md) (3) | Was the entry's group decided first, or left to where it landed? |
+| I appended a new entry and it silently joined the previous group; the count gate went red and I thought position didn't matter | [`12`](criteria/12-文档治理.md) (4) | Was the entry's group decided first, or left to where it landed? |
 
-**Coverage of this table, stated in real numbers**: 16/16 criterion volumes (`00-定名` is naming, not a criterion); all 114/114 criteria are reachable through their volume. But the third column gives just one representative symptom per volume — 16 sentences, **not a 114-symptom per-entry index**. Recall has not been measured; don't mistake volume-level coverage for entry-level symptom coverage. When your situation isn't in this table, use the §4 contents table below to find it by topic. ⛔ Never conclude "this problem has never appeared here" just because it isn't in the table — that is exactly what the symptom-index criterion in [`07`](criteria/07-协作与评审.md) forbids.
+**Coverage of this table, stated in real numbers**: 16/16 criterion volumes (`00-定名` is naming, not a criterion); all 118/118 criteria are reachable through their volume. But the third column gives just one representative symptom per volume — 16 sentences, **not a 118-symptom per-entry index**. Recall has not been measured; don't mistake volume-level coverage for entry-level symptom coverage. When your situation isn't in this table, use the §4 contents table below to find it by topic. ⛔ Never conclude "this problem has never appeared here" just because it isn't in the table — that is exactly what the symptom-index criterion in [`07`](criteria/07-协作与评审.md) forbids.
 
-## Contents (17 volumes / 114 entries)
+## Contents (17 volumes / 118 entries)
 
 > This table is organised by volume, for orientation. If you have one specific thing in hand and don't know which volume, use "Find the volume by situation" above.
 
@@ -181,7 +181,7 @@ After those five steps you're not holding "a collection to read" — you're hold
 | [`01a-阈值与对照`](criteria/01a-阈值与对照.md) | 9 | Thresholds need a physical basis; comparisons must be same-source, same-environment |
 | [`01b-口径与计数`](criteria/01b-口径与计数.md) | 10 | Define the counting convention first; the measuring instrument needs checking too |
 | [`02a-断言记账`](criteria/02a-断言记账.md) | 5 | Assertion-count floors, booking non-PASS results, criteria must be executable |
-| [`02b-闸门设计`](criteria/02b-闸门设计.md) | 9 | A gate must be able to go red, and red must mean the world changed |
+| [`02b-闸门设计`](criteria/02b-闸门设计.md) | 12 | A gate must be able to go red, and red must mean the world changed |
 | [`03a-锚点与引用`](criteria/03a-锚点与引用.md) | 7 | Anchor validity needs a convention; an excerpt is evidence |
 | [`03b-解析与切块`](criteria/03b-解析与切块.md) | 7 | Stable identity for parsed lines, structural skeleton, dedup |
 | [`04a-状态真相`](criteria/04a-状态真相.md) | 6 | On disk, or an API returning 200, still isn't "in use" |
@@ -193,7 +193,7 @@ After those five steps you're not holding "a collection to read" — you're hold
 | [`09-迁移与归档`](criteria/09-迁移与归档.md) | 3 | Whole-tree byte-exact moves, full hash reconciliation, compute goes to the data |
 | [`10-排版与渲染`](criteria/10-排版与渲染.md) | 6 | Metrics, increments, three-way comparison, end-to-end build |
 | [`11-依赖与就绪`](criteria/11-依赖与就绪.md) | 5 | A name isn't an existence; conjunctive conditions need each end proven |
-| [`12-文档治理`](criteria/12-文档治理.md) | 3 | Assign ownership first, derived views, goals that can't be expressed |
+| [`12-文档治理`](criteria/12-文档治理.md) | 4 | Assign ownership first, derived views, goals that can't be expressed |
 
 ## Where these came from
 
@@ -205,7 +205,7 @@ So they share one feature: **they all point at "looks right but isn't."** That's
 
 ## Snapshot notice
 
-**This repo takes the 2026-11-24 snapshot as its baseline, with disciplined supplements on 2026-11-25 and 2026-11-26: 114 entries. It still does not track the main library automatically.**
+**This repo takes the 2026-11-24 snapshot as its baseline, with disciplined supplements on 2026-11-25, 2026-11-26 and 2026-11-27: 118 entries. It still does not track the main library automatically.**
 
 The main library is still growing (394 entries at present), and the redaction screening was done entry by entry, not as an automated pipeline. So what you have here is "what this criteria set looks like," not "the latest version." Both supplements were one-time manual selections, not automatic synchronization.
 
@@ -236,4 +236,4 @@ still counts as use and still needs attribution — but not the full licence tex
 
 ---
 
-**Zojuta Lite (禅院塔·籁)** · criteria-layer snapshot 2026-11-24 · supplemented 2026-11-25 and 2026-11-26 · 114 entries / 17 volumes
+**Zojuta Lite (禅院塔·籁)** · criteria-layer snapshot 2026-11-24 · supplemented 2026-11-25, 2026-11-26 and 2026-11-27 · 118 entries / 17 volumes
