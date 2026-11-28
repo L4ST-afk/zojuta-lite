@@ -4,6 +4,16 @@
 
 This repository is a **criteria-layer snapshot**, not the master library. In keeping with that, this file records only this repository's own landing and changes, and makes no claim to track the master.
 
+## 0.5.0 — 2026-11-29 (skill entry shell + master index; criteria text untouched)
+
+- **New `SKILL.md`**: the skill entry shell for this repo, capped at 5,000 characters and about 2k in practice. Four parts only: the boundary notice (no runtime implementation; criteria are not guaranteed to fit your situation; not to be executed as rules; no warranty), scale, a three-step usage path (locate → read one entry → settle applicability), and the 17-volume routing table. ⛔ No criteria text is contained or duplicated here.
+- **New `INDEX.md`**: a 426-entry master index generated from `criteria/*.md` on the fly, as `id | title | volume | line-in-volume`. For locating only; the header states ⛔ do not read it whole. No missing ids.
+- **Volume routing follows actual content, not volume names**: `04b` is named "readiness and convergence" but its text is about tool contracts and the authority of evidence; `11` is named "dependencies and readiness" but its text is about network and migration dependencies; `12` is named "document governance" and its text covers failure-direction drift and placement of new entries. Volume names are unchanged in this version (out of scope), but the routing table describes what each volume actually holds, so an agent is not misled.
+- **Corrected the "agent" row in both READMEs**: it previously said "rewrite the criterion paragraph as must / must not and put it in a system prompt or gate description". That advice skips the applicability check and amounts to using a criterion as runtime code, contradicting boundary item 3. It now reads "locate → read one entry → settle scope of application → then consider rewriting", with entry points pointing at `SKILL.md` and `INDEX.md`. Both languages updated together.
+- **Corrected `NOTICE`**: it said "2026-11-24, supplement 2026-11-25, 17 volumes, 113 entries" — both count and dates were stale. Now "from 2026-11-24, supplement 2026-11-28, 17 volumes, 426 entries".
+- **Fourth CI leg added**: `SKILL.md` at most 5,000 characters; the volume/entry counts stated in `SKILL.md` match the disk; `INDEX.md` row count matches the disk entry count; every volume file referenced by `INDEX.md` exists. The original three legs (count reconciliation, link resolution, file hygiene) are unchanged.
+- **Untouched**: all 426 criteria are byte-identical; volume set, volume names and volume division unchanged; redaction policy unchanged; this repo still imposes no per-volume character cap (the main library's 12,000 limit does not apply here).
+
 ## 0.4.0 — 2026-11-28 (full-batch supplement: +197 entries, 229 → 426)
 
 - **Collected**: the main ledger now holds 426 entries and this repo had 229 of them. This round rewrites the remaining 197 into the four-part form (problem / mechanism / evidence / criterion) under the redaction rules. Original ids are recorded per entry. Closing reconciliation: 16 criteria volumes, 426 entries, 426 original ids all unique, empty diff against the main ledger, zero missing parts, no duplicate titles.
