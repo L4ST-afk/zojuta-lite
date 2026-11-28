@@ -4,6 +4,13 @@
 
 This repository is a **criteria-layer snapshot**, not the master library. In keeping with that, this file records only this repository's own landing and changes, and makes no claim to track the master.
 
+## 0.5.1 — 2026-11-29 (internal review vocabulary removed; criteria substance untouched)
+
+- **What changed**: 17 occurrences of the dispatch/seat vocabulary in volumes `01a`, `04a`, `05`, `06`, `07`, `08` and in `INDEX.md` now use plain terms — dispatch became "hand-off" or "work order" depending on part of speech, and "seat" in the review sense became "reviewer". Two in-volume headings changed with them, kept word-for-word in step with `INDEX.md`. Directions, readings, ids, volume split and in-volume line numbers are unchanged; the index row count and line-number reconciliation still pass.
+- **Why**: this repository is a public artifact, and review-dispatch flow is internal vocabulary. The outward check flags those words; leaving them in invites readers to think the collection describes some particular review organization. The desensitization table (0.4.0) now carries the same mapping: dispatch → hand-off / work order, review seat → reviewer.
+- **Untouched**: the substance of all 426 criteria. "Seat" as a counting unit in volume `05` (one row per seat, appended seat by seat) stays — that is not review vocabulary.
+- **Gates**: all four legs green (17 volumes / 426 entries / 426 index rows / links resolve / no trailing whitespace or CRLF); outward check: 0 hard blocks, 0 hints.
+
 ## 0.5.0 — 2026-11-29 (skill entry shell + master index; criteria text untouched)
 
 - **New `SKILL.md`**: the skill entry shell for this repo, capped at 5,000 characters and about 2k in practice. Four parts only: the boundary notice (no runtime implementation; criteria are not guaranteed to fit your situation; not to be executed as rules; no warranty), scale, a three-step usage path (locate → read one entry → settle applicability), and the 17-volume routing table. ⛔ No criteria text is contained or duplicated here.
