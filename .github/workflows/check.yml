@@ -27,20 +27,64 @@ jobs:
         run: |
           python3 - <<'PY'
           import glob, os, re, sys
+          FLOOR = 114  # 只当地板防删减，增补不受限
           vols = sorted(glob.glob('criteria/*.md'))
-          # 00 卷是命名来历，其 ## 是小节不是判据 → 不计条目
-          entries = sum(len(re.findall(r'^## ', open(v, encoding='utf-8').read(), re.M))
-                        for v in vols if not os.path.basename(v).startswith('00-'))
+          pervol = {}
+          for v in vols:
+              key = os.path.basename(v).split('-')[0]
+              if key == '00':
+                  continue
+              pervol[key] = len(re.findall(r'^## ', open(v, encoding='utf-8').read(), re.M))
+          nvol, nent = len(vols), sum(pervol.values())
           bad = []
-          if len(vols) != 17: bad.append(f'卷数 {len(vols)} ≠ 17')
-          if entries != 114: bad.append(f'条数 {entries} ≠ 114')
-          for f, pat in (('README.md', r'17 卷'), ('README.md', r'114'), ('README.en.md', r'17 volumes'), ('README.en.md', r'114')):
-              if not re.search(pat, open(f, encoding='utf-8').read()):
-                  bad.append(f'{f} 未写 {pat}')
-          print(f'卷 {len(vols)}｜条 {entries}')
+          if nent < FLOOR:
+              bad.append(f'条数 {nent} 低于地板 {FLOOR}（本闸只防删减，增补不受限）')
+
+          # 自述数字不硬编码：下列位点的数字全部现读，逐处比对磁盘实数
+          CASES = [
+              ('README.md', r'(\d+) 卷 (\d+) 条。', ('nvol', 'nent')),
+              ('README.md', r'(\d+) 条判据', ('nent',)),
+              ('README.md', r'读完 (\d+) 条', ('nent',)),
+              ('README.md', r'(\d+) 卷 / (\d+) 条', ('nvol', 'nent')),
+              ('README.md', r'现 (\d+) 条', ('nent',)),
+              ('README.md', r'(\d+) 条 / (\d+) 卷', ('nent', 'nvol')),
+              ('README.en.md', r'(\d+) volumes, (\d+) entries', ('nvol', 'nent')),
+              ('README.en.md', r'(\d+) criteria', ('nent',)),
+              ('README.en.md', r'read all (\d+) entries', ('nent',)),
+              ('README.en.md', r'all (\d+)/(\d+) criteria', ('nent', 'nent')),
+              ('README.en.md', r'(\d+) volumes / (\d+) entries', ('nvol', 'nent')),
+              ('README.en.md', r': (\d+) entries\. It', ('nent',)),
+              ('README.en.md', r'(\d+) entries / (\d+) volumes', ('nent', 'nvol')),
+          ]
+          want = {'nvol': nvol, 'nent': nent}
+          for f, pat, groups in CASES:
+              t = open(f, encoding='utf-8').read()
+              hits = list(re.finditer(pat, t))
+              if not hits:
+                  bad.append(f'{f} 缺声明位点 /{pat}/（改句式须同步改闸）')
+                  continue
+              for m in hits:
+                  ln = t.count('\n', 0, m.start()) + 1
+                  for gi, g in enumerate(groups, 1):
+                      if int(m.group(gi)) != want[g]:
+                          bad.append(f'{f}:{ln} 写 {m.group(gi)}，应为 {want[g]}　「{m.group(0)}」')
+
+          # 目录表逐卷对账：表里每卷条数必须等于该卷实际 ## 数，卷集也必须一致
+          f = 'README.md'
+          t = open(f, encoding='utf-8').read()
+          rows = dict(re.findall(r'\|\s*\[`([0-9a-z]+)`\]\(criteria/[^)]+\)\s*(\d+)\s*条\s*\|', t))
+          if not rows:
+              bad.append(f'{f} 未找到逐卷条数表')
+          if set(rows) != set(pervol):
+              bad.append(f'{f} 目录表卷集与磁盘不符：缺 {sorted(set(pervol) - set(rows))} 多 {sorted(set(rows) - set(pervol))}')
+          for k in sorted(set(rows) & set(pervol)):
+              if int(rows[k]) != pervol[k]:
+                  bad.append(f'{f} 目录表 {k} 写 {rows[k]} 条，磁盘实为 {pervol[k]}')
+
+          print(f'卷 {nvol}｜条 {nent}｜自述位点 {len(CASES)} 组｜目录表 {len(rows)} 行')
           if bad:
-              print('✗', '；'.join(bad)); print('改数字三处同源：README 中英 + CHANGELOG'); sys.exit(1)
-          print('✓ 计数对账通过')
+              print('✗', *bad, sep='\n  '); print('改数字三处同源：README 中英 + CHANGELOG'); sys.exit(1)
+          print('✓ 计数对账通过（自述现读，无硬编码条数）')
           PY
 
       - name: 相对链接落地
