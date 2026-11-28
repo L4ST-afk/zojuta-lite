@@ -102,11 +102,13 @@ Note the last clause — *not against a number the subject reports about itself*
 
 One set of criteria, three very different sets of moves. ⛔ Don't borrow someone else's method.
 
+This repo can be loaded as a skill: [SKILL.md](SKILL.md) is the entry shell (about 2k characters) holding only the boundary notice and the volume routing — **no criteria text**. The text stays in `criteria/`; locate a single entry via [INDEX.md](INDEX.md) and read only that one. ⛔ Never load a whole volume: they run 3.9k–29.5k characters and no context will hold them.
+
 | You are | What you do | Where you enter | What you get |
 |---|---|---|---|
 | **A person**, doing the work, wanting to check yourself | Take the one thing in front of you into a volume and ask, entry by entry, "does this run count as a violation?" | §Contents → the volume → the criterion | A verdict in three grades: violation / no violation / insufficient evidence |
 | **A person**, reviewing someone else's work | Pick 3–5 entries via the reverse lookup below, make them a short checklist, and write a line per item while reviewing | "Find the volume by situation" below | A checklist you can paste into the review record |
-| **An agent**, wanting the model to hold the line itself | Rewrite **the criterion paragraph** as "must / must not" and put it in a system prompt or a gate description | the volume → criterion → rewrite | One condition that can be judged true or false |
+| **An agent**, wanting the model to hold the line itself | Locate first, read only the matching entry, **settle its scope of application**, and only then consider rewriting it as "must / must not" — ⛔ skipping that step means using a criterion as runtime code | [SKILL.md](SKILL.md) → [INDEX.md](INDEX.md) → one entry in `criteria/` | One condition that can be judged true or false, carrying its scope |
 | **An author**, writing your own standard | Borrow the question, not the numbers; derive thresholds on your own ground | any similar volume | Your own rubric draft |
 
 ⛔ What none of the three should do: read all 426 entries front to back. You won't retain them; you'll keep a few images instead.
