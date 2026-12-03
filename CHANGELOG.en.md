@@ -2,6 +2,14 @@
 
 `[中文](CHANGELOG.md) · English`
 
+0.7.0 — 2026-12-03 (full batch: +17 entries, 442 → 459)
+- **Coverage**: the main library's ledger now holds 459 entries; this repo had 442. The remaining 17 (§2.443–§2.459) were rewritten into the four-part shape (problem / mechanism / evidence / criterion) under the redaction rules.
+- **Themes in this batch**: file-size budgets must be a hard number plus a measuring script, sinking detail requires leaving a searchable name and a when-to-look line, watchers must bind to this run's new write rather than an old terminal state, resume eligibility is a conjunction of conditions, glow boundaries live in the clipping container not the element, measure geometry before touching parameters when a defect keeps its shape, style rules anchor to current context instead of static bans, blind review needs both a fresh session and a separate workspace, parameter contracts belong in the schema, a frozen regression ledger binds to a tree not a branch, gates belong upstream of branch points, state normalisation must default to the conservative tier, path resolution that leans on directory depth produces false reds, looking up a value as a key degrades silently, scan cross-segment dependencies before slicing, parallelism pays only when setup cost is divisible, mixed stdout needs an isolated machine channel.
+- **Redaction**: same table as 0.6.0 — project and product names become "some project / some side", ticket IDs and internal codenames dropped, absolute paths and script names dropped, exact readings reduced to magnitudes. Two additions this round: CLI tool names and config field names become "some script / some key"; criterion sections state how to set a threshold, never what number to set. Mechanism and criterion substance unchanged; four-part order unchanged.
+- **Volumes**: `01a` 36→37, `02a` 9→10, `02b` 53→54, `03b` 17→19, `04a` 41→44, `04b` 14→16, `07` 26→27, `08` 43→44, `10` 28→30, `11` 12→13, `12` 37→39; no additions to `01b`, `03a`, `05`, `06`, `09`. Per-volume headers and the README contents table were resynced.
+- **Sync points**: 442→459 across README.md, README.en.md, INDEX.md, SKILL.md (description and scale line) and NOTICE; snapshot dates extended to 2026-12-03; INDEX.md regenerated from `criteria/*.md`, numbers 1–459 with no gaps or duplicates.
+- **Gates**: all four legs green (`git diff --check`, fragment counts, three-way agreement, SKILL character count).
+
 This repository is a **criteria-layer snapshot**, not the master library. In keeping with that, this file records only this repository's own landing and changes, and makes no claim to track the master.
 
 ## 0.6.0 — 2026-11-29 (full batch: +16 entries, 426 → 442)
