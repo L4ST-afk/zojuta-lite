@@ -4,6 +4,10 @@
 
 # Zojuta Lite (禅院塔·籁) · a criteria set
 
+> **In one line**: 459 machine-checkable engineering criteria; each answers one question — "does what I just did count as a violation?"
+> **When you need it**: Before writing a gate, reconciling accounts, or signing off a delivery — to find the questions worth asking.
+> **Start here**: `INDEX.md`; go by the task in hand, not from page one.
+
 **A set of criteria for auditing your own engineering. It doesn't hand you answers — it hands you the questions worth asking.**
 
 > *Six sides, seven stories, weathered grey brick.*
