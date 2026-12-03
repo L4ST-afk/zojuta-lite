@@ -158,22 +158,22 @@ After those five steps you're not holding "a collection to read" — you're hold
 
 | What I'm doing | Go to | Ask this first |
 |---|---|---|
-| Setting a threshold, running a control | [`01a`](criteria/01a-阈值与对照.md) (36) | Is this floor back-derived from actual results, or copied from a document? |
+| Setting a threshold, running a control | [`01a`](criteria/01a-阈值与对照.md) (37) | Is this floor back-derived from actual results, or copied from a document? |
 | Counting runs, measuring coverage, calibrating an instrument | [`01b`](criteria/01b-口径与计数.md) (21) | Is the counting convention defined first? Has the instrument been re-checked? |
-| Writing assertions, editing tests | [`02a`](criteria/02a-断言记账.md) (9) | Does it still pass with one assertion deleted? Is every non-PASS entry booked? |
-| Writing a gate, adding a check | [`02b`](criteria/02b-闸门设计.md) (53) | Has this gate ever gone red? Does red mean the world actually changed? |
+| Writing assertions, editing tests | [`02a`](criteria/02a-断言记账.md) (10) | Does it still pass with one assertion deleted? Is every non-PASS entry booked? |
+| Writing a gate, adding a check | [`02b`](criteria/02b-闸门设计.md) (54) | Has this gate ever gone red? Does red mean the world actually changed? |
 | I cited a line number in another file; after their rewrite it points nowhere, and I blame my own docs | [`03a`](criteria/03a-锚点与引用.md) (18) | Is that reference a bare line number, or a convention-defined anchor? |
-| A script reported success but dropped the lines it wasn't meant to touch, and I suspect the lines it did touch | [`03b`](criteria/03b-解析与切块.md) (17) | Were the non-target lines written back byte-for-byte and asserted as such? |
-| A script returned empty and I concluded "no data", but the query had actually failed or exceeded its window | [`04a`](criteria/04a-状态真相.md) (41) | Is this "none" proven by the response, or inferred from the request parameters? |
-| Self-checks all say ready yet nothing is actually used, and I write it off as a transient glitch | [`04b`](criteria/04b-就绪与收敛.md) (14) | Has a second, independent sample verified it really takes effect? |
+| A script reported success but dropped the lines it wasn't meant to touch, and I suspect the lines it did touch | [`03b`](criteria/03b-解析与切块.md) (19) | Were the non-target lines written back byte-for-byte and asserted as such? |
+| A script returned empty and I concluded "no data", but the query had actually failed or exceeded its window | [`04a`](criteria/04a-状态真相.md) (44) | Is this "none" proven by the response, or inferred from the request parameters? |
+| Self-checks all say ready yet nothing is actually used, and I write it off as a transient glitch | [`04b`](criteria/04b-就绪与收敛.md) (16) | Has a second, independent sample verified it really takes effect? |
 | Writing to disk, migrating, anything with side effects | [`05`](criteria/05-副作用与写入安全.md) (45) | What is the evidence before, during and after the write? |
 | Reconciling, accepting, delivering | [`06`](criteria/06-交付与验收.md) (37) | Which layer of done are you at? Does a preview passing mean delivery passed? |
-| Parallel sessions, handover, review | [`07`](criteria/07-协作与评审.md) (26) | Did you hand over the verdict or the evidence? Did the retelling drift? |
-| Chasing a nondeterministic bug, probing | [`08`](criteria/08-探测与瓶颈.md) (43) | Have you fixed the shape first, or are you burning calls? |
+| Parallel sessions, handover, review | [`07`](criteria/07-协作与评审.md) (27) | Did you hand over the verdict or the evidence? Did the retelling drift? |
+| Chasing a nondeterministic bug, probing | [`08`](criteria/08-探测与瓶颈.md) (44) | Have you fixed the shape first, or are you burning calls? |
 | Moving data, archiving, changing machines | [`09`](criteria/09-迁移与归档.md) (5) | Is it a byte-for-byte move? Did the full hashes reconcile? |
-| I estimated width by counting characters as full-width ems and judged "doesn't fit" when it did | [`10`](criteria/10-排版与渲染.md) (28) | Was the Latin string width measured, or converted from ems? |
-| I fixed the error at the end of the chain; the symptom vanished but the result didn't change | [`11`](criteria/11-依赖与就绪.md) (12) | Did the failure start here, or at an earlier decision? |
-| I appended a new entry and it silently joined the previous group; the count gate went red and I thought position didn't matter | [`12`](criteria/12-文档治理.md) (37) | Was the entry's group decided first, or left to where it landed? |
+| I estimated width by counting characters as full-width ems and judged "doesn't fit" when it did | [`10`](criteria/10-排版与渲染.md) (30) | Was the Latin string width measured, or converted from ems? |
+| I fixed the error at the end of the chain; the symptom vanished but the result didn't change | [`11`](criteria/11-依赖与就绪.md) (13) | Did the failure start here, or at an earlier decision? |
+| I appended a new entry and it silently joined the previous group; the count gate went red and I thought position didn't matter | [`12`](criteria/12-文档治理.md) (39) | Was the entry's group decided first, or left to where it landed? |
 
 **Coverage of this table, stated in real numbers**: 16/16 criterion volumes (`00-定名` is naming, not a criterion); all 459/459 criteria are reachable through their volume. But the third column gives just one representative symptom per volume — 16 sentences, **not a 442-symptom per-entry index**. Recall has not been measured; don't mistake volume-level coverage for entry-level symptom coverage. When your situation isn't in this table, use the §4 contents table below to find it by topic. ⛔ Never conclude "this problem has never appeared here" just because it isn't in the table — that is exactly what the symptom-index criterion in [`07`](criteria/07-协作与评审.md) forbids.
 
