@@ -2,6 +2,13 @@
 
 `[中文](CHANGELOG.md) · English`
 
+0.8.0 — 2026-12-05 (single-entry supplement: +1, 459 → 460)
+- **Coverage**: §2.464 from the main ledger rewritten into the redacted four-part form (problem / mechanism / evidence / criteria) and filed under `02b-gate-design` (volume now 55 entries).
+- **Theme**: an exemption condition written as a subset feature of the object class — the accidental trait of one sample taken for the class definition; some members of the same class are caught, others pass, and the failure direction is a false red.
+- **Redaction**: project and directory names, regex literals and accounts removed; the letter-only vs hyphenated distinction and the red/green readings (rc=1 before, rc=0 after) are kept.
+- **Sync points**: 459→460 across README.md, README.en.md, INDEX.md, SKILL.md and NOTICE; snapshot date extended to 2026-12-05; `02b` header 54→55; INDEX gains §2.464 (line 707).
+- **Gate**: `git diff --check` clean; entry count 460 matches the README / INDEX / SKILL self-reports.
+
 0.7.0 — 2026-12-03 (full batch: +17 entries, 442 → 459)
 - **Coverage**: the main library's ledger now holds 459 entries; this repo had 442. The remaining 17 (§2.443–§2.459) were rewritten into the four-part shape (problem / mechanism / evidence / criterion) under the redaction rules.
 - **Themes in this batch**: file-size budgets must be a hard number plus a measuring script, sinking detail requires leaving a searchable name and a when-to-look line, watchers must bind to this run's new write rather than an old terminal state, resume eligibility is a conjunction of conditions, glow boundaries live in the clipping container not the element, measure geometry before touching parameters when a defect keeps its shape, style rules anchor to current context instead of static bans, blind review needs both a fresh session and a separate workspace, parameter contracts belong in the schema, a frozen regression ledger binds to a tree not a branch, gates belong upstream of branch points, state normalisation must default to the conservative tier, path resolution that leans on directory depth produces false reds, looking up a value as a key degrades silently, scan cross-segment dependencies before slicing, parallelism pays only when setup cost is divisible, mixed stdout needs an isolated machine channel.
